@@ -1,11 +1,6 @@
   <p class="kicker" style="margin-top:34px">A free tool, with the research behind it</p>
   <h1>How much of your retirement fund is riding on AI's data centers?</h1>
-  <p class="lede">Pick the fund in your 401(k) or IRA and see. Then look through to what the six companies building those data centers have promised to pay.</p>
-  <div class="parts">
-    <a href="#tool"><span class="ptag">Part 1 · The tool</span><b>What is in your fund</b><span>Pick a fund and it shows the split: the fund's own report and arithmetic. The only judgment is which companies count, and the list is shown.</span></a>
-    <a href="#research"><span class="ptag">Part 2 · The research</span><b>What those companies owe</b><span>What six companies have borrowed and promised to pay, taken from their filings, and what I make of it.</span></a>
-  </div>
-  <p class="small doors">Work in finance? <a href="#pro">The same work in your terms</a>. Want to reach me? <a href="#about">Who made this</a>.</p>
+  <p class="lede">Pick the fund in your 401(k) or IRA, enter your balance, and see in dollars how much depends on the AI data-center build-out. Free, no sign-up.</p>
   <noscript><p><b>This page needs JavaScript to show its figures.</b> The same numbers are in README.md and in the CSV files under data/processed in the repository.</p></noscript>
     <div class="tool" id="tool">
       <p class="kicker part-tag">Part 1 · The tool</p>
@@ -19,6 +14,7 @@
         <div class="rows" id="rows"></div>
       </div>
       <p class="few" id="few"></p>
+      <p class="small" style="margin:8px 0 0">The only judgment here is which companies count, and the list is shown under "What counts, and where this comes from" below.</p>
       <div class="share">
         <button type="button" class="chip" id="share-copy">Copy my result to share</button>
         <button type="button" class="chip" id="share-link">Copy a link to this fund</button>
@@ -49,6 +45,11 @@
         </ul>
       </div></details>
     </div>
+  <div class="parts">
+    <a href="#tool"><span class="ptag">Part 1 · The tool</span><b>What is in your fund</b><span>Pick a fund. See how many of your dollars sit in the companies building AI's data centers.</span></a>
+    <a href="#research"><span class="ptag">Part 2 · The research</span><b>Go deeper: the debts behind the build-out</b><span>Optional longer read: what six big tech companies have borrowed and promised to pay to build data centers.</span></a>
+  </div>
+  <p class="small doors">Work in finance? <a href="#pro">Jump to the technical version</a>. Want to reach me? <a href="#about">Who made this</a>.</p>
   <p class="small" id="tool-more" style="margin-top:12px"></p>
   <dl class="ask" id="ask">
     <div><dt>Did I choose this?</dt><dd>Probably not on purpose. Most index funds buy every company on their list in proportion to its size. These companies have become the largest, so they take the largest share.</dd></div>
@@ -57,13 +58,13 @@
   </dl>
   <div class="divide" id="research">
     <p class="kicker part-tag">Part 2 · The research</p>
-    <p class="divide-head">That was the tool. What follows is research.</p>
+    <p class="divide-head">That's your answer. Want the story behind it? (Optional, longer read)</p>
     <p>The tool reported what a fund holds, as the fund itself filed it. From here the page follows those dollars into six companies: what they have borrowed and promised to pay, taken from their own filings, with my own read at the end. It is information to help you understand what you own. It is not advice on what to buy or sell.</p>
     <ul class="toc">
       <li><a href="#ledger">What the six have promised</a></li>
       <li><a href="#why">Why the bill keeps growing</a></li>
-      <li><a href="#verdict">My read</a></li>
-      <li><a href="#check">Check it</a></li>
+      <li><a href="#verdict">My take</a></li>
+      <li><a href="#check">Check the sources</a></li>
     </ul>
   </div>
 
@@ -73,7 +74,7 @@
     <p class="lede">The gap is rent. <span id="lede-running"></span> is for buildings and equipment they already use. <b id="lede-signed"></b> is for buildings, mostly data centers, that are not ready yet: signed, and not on any balance sheet yet. Each company states that figure in one sentence of a footnote. Lookthrough collects the sentence from every report and puts it in a ledger, one bill per company.</p>
     <p class="who"><b>The six:</b> Microsoft, Alphabet (Google), Amazon, Meta, Oracle and CoreWeave. OpenAI and Anthropic are not on this list. OpenAI is a private company and does not publish financial statements. Anthropic went public in November 2026, as this version was being finished. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm" title="As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of approximately $900.9 billion, substantially all of which is related to compute and infrastructure.">Its prospectus</a> reports about $901 billion of commitments, nearly all for computing and data centers, including leases that have not started. It has not yet filed a quarterly report and is not yet in the funds the tool reads, so it has no bill here. It is the first company to add.</p>
     <p>In household terms: a mortgage, a car lease you are already paying, and a lease you have signed on an apartment that is still being built.</p>
-    <h3 style="margin-top:1.6em">The ledger</h3>
+    <h3 style="margin-top:1.6em">What each company owes</h3>
     <p class="result" id="lev-head"></p>
     <p id="lev-text"></p>
     <div class="ledger" id="bills"></div>
@@ -123,7 +124,7 @@
 
   <section id="verdict">
     <div class="verdict">
-      <p class="kicker">Research · my read (this part is opinion)</p>
+      <p class="kicker">Research · my take (this part is opinion)</p>
       <h2 id="verdict-head"></h2>
       <p id="verdict-text"></p>
       <p id="verdict-fund"></p>
@@ -134,7 +135,7 @@
   </section>
 
   <section id="check">
-    <p class="kicker">Check it</p>
+    <p class="kicker">Check the sources</p>
     <h2>Each bill can be checked against the filings.</h2>
     <p>The lease line on every bill links to the sentence it was read from. The other lines are figures each company reports in its financial statements, and the workings page shows how each is built.</p>
     <div class="cards">
@@ -225,7 +226,7 @@ function bill(r, top){
   $("#lede-running").textContent = billion(ALL.leases); $("#lede-signed").textContent = billion(ALL.signed);
   $("#lev-head").innerHTML = `${words[COOL.length]} of the six have promised under ${x1(CEIL)} years of their cash profit. ${HOT.map(r=>`${NAME[r.ticker]} has promised <b>${x1(r.pro_forma)}</b>`).join(" and ")}.`;
   $("#lev-text").textContent = `Each row builds one company's total from three kinds of promise and divides it by what the company earns in a year. The reading sets tomorrow's rent against today's earnings: it counts leases that have not started and holds earnings at today's level. ${(h=>h.length ? `${list(h.map(r=>`${NAME[r.ticker]} counts ${B(row(r.ticker).backlog)}`))} of signed customer contracts still to be delivered; the bills show how much has to arrive on time.` : "")(HOT.filter(r=>row(r.ticker).backlog!=null))}`;
-  $("#bills").innerHTML = `<div class="lrow lhead"><span>Company</span><span>Borrowed</span><span>+ Leases running</span><span>+ Leases signed, not started</span><span>= Total promised</span><span>In years of cash profit</span><span></span></div>` +
+  $("#bills").innerHTML = `<div class="lrow lhead"><span>Company</span><span>Borrowed</span><span>+ Leases running</span><span>+ Leases signed, not started</span><span>= Total promised</span><span>Years of cash profit needed to pay it off</span><span></span></div>` +
     LEV.map(r=>bill(r, top)).join("") +
     `<div class="lrow ltotal"><span class="co">Six together</span><span class="v">${B(ALL.debt)}</span><span class="v">${B(ALL.leases)}</span><span class="v">${B(ALL.signed)}</span><span class="v t">${B(ALL.total)}</span><span class="x"><b>${x1(ALL.pro_forma)}</b> years<small>${x1(ALL.today)} before signed leases</small></span><span></span></div>`;
   const dates = [...new Set(LEV.map(r=>r.as_of))].sort(), atBook = sum(LEV,r=>r.signed_at_book_rate);
@@ -389,7 +390,7 @@ const capexShare = capex/cfo;
 const S = A.nvidia;
 $("#c-nvidia").textContent = B(S.narrow);
 
-/* ---------- My read ---------- */
+/* ---------- My take ---------- */
 function renderFundLine(m){
   const c = v => v<0.05 ? "under a tenth of a cent" : v.toFixed(1)+" cents";
   const hot = HOTNAMES.reduce((s,n)=>s+(m.byCustomer[n]||0),0), cool = COOL.reduce((s,r)=>s+(m.byCustomer[NAME[r.ticker]]||0),0);

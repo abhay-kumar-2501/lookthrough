@@ -158,7 +158,7 @@ def main() -> None:
         "index.html",
         site_shell.SITE_NAME,
         description(payload["argument"]),
-        f"Built from SEC filings · latest read {asof}",
+        f"Built from official company and fund reports (SEC filings) · updated {asof}",
         payload,
         card_title="How much of your retirement fund is riding on AI's data centers?",
     )

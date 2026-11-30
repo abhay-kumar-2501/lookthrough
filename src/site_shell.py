@@ -31,9 +31,9 @@ ANTHROPIC = {
 CONTACT = "https://www.linkedin.com/in/abhay-kumar2501"  # where a reader can reach the author
 PAGES = [
     ("index.html", "The tool"),
-    ("spenders.html", "Research: the workings"),
-    ("nvidia.html", "Research: NVIDIA"),
-    ("method.html", "Method and checks"),
+    ("spenders.html", "How the numbers are built"),
+    ("nvidia.html", "Side note: NVIDIA"),
+    ("method.html", "How it works"),
 ]
 FONTS = (
     "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600"

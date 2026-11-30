@@ -90,7 +90,7 @@ def body(c: dict, checks: dict) -> str:
          f"Tested against {c['dep_n']} effects the companies themselves disclosed: average miss {c['dep_err']:.1f}%, worst {c['dep_max']:.0f}%. One setting was tuned to those same disclosures, so this is a fit, not an independent test."),
     ]
     table = "".join(f"<tr><td style='min-width:170px'><b>{a}</b></td><td class='wrap'>{b}</td></tr>" for a, b in rows)
-    return f"""  <p class="kicker" style="margin-top:34px">Method and checks</p>
+    return f"""  <p class="kicker" style="margin-top:34px">How it works</p>
   <h1>How this was built, and how far to trust it</h1>
   <p class="lede">Almost every figure on this site comes from a filing with the US securities regulator and can be traced to the sentence it came from. This page says who did what, how to check any number yourself, which calls were judgment, and what changed after the work was reviewed.</p>
 
@@ -105,7 +105,7 @@ def body(c: dict, checks: dict) -> str:
           <li><b>Made of.</b> The fund's own holdings report and arithmetic. The only judgment is which companies are on the two lists, and the lists are shown.</li>
           <li><b>What it is not.</b> A forecast, a rating of a fund, or advice on what to hold.</li>
         </ul></div>
-      <div><span class="ptag">Part 2 · The research</span><b>What those companies owe</b>
+      <div><span class="ptag">Part 2 · The research</span><b>Go deeper: the debts behind the build-out</b>
         <ul>
           <li><b>Where.</b> The rest of the first page, the workings and the NVIDIA note.</li>
           <li><b>What it does.</b> Adds up what the six have borrowed and promised to pay, and compares it with what they earn.</li>
@@ -223,7 +223,7 @@ def main() -> None:
     asof = pd.Timestamp(c["latest_filing"]).strftime("%-d %B %Y")
     html = site_shell.render(
         "method.html",
-        "Method and checks",
+        "How it works",
         "Who did what, where every figure comes from, how to check it, which calls were judgment, and what changed after review.",
         f"Latest filing read: {asof}",
         body=body(c, make_checklist.status()),

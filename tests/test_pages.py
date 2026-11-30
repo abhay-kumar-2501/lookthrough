@@ -745,7 +745,9 @@ def test_front_page_is_one_topic_fund_first_then_the_bills(root):
     # a tool and a research note are different things, and the page says which part is which
     tool = html[html.index('id="tool"'): html.index('id="research"')]
     assert "Part 1 · The tool" in tool and "Part 2 · The research" in html[html.index('id="research"'): html.index('id="ledger"')]
-    assert 'href="#tool"' in html[: html.index('id="tool"')] and 'href="#research"' in html[: html.index('id="tool"')]
+    # the fund picker comes first; the two-part guide sits directly beneath it, before the research begins
+    guide = html[html.index('id="tool"'): html.index('id="research"')]
+    assert 'href="#tool"' in guide and 'href="#research"' in guide
     assert "this part is opinion" in html[html.index('id="verdict"'): html.index('id="check"')]
     assert html.count("<h1>") == 1 and "retirement fund" in html[html.index("<h1>"): html.index("</h1>")]
     # the chip seller's guarantees are a separate question: linked as a companion note, not told on this page
