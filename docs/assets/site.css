@@ -209,6 +209,16 @@ footer nav a{text-decoration:none;color:var(--text-2)}
   .verdict,.tool{padding:16px}
   details.ev .ev-body{padding:12px 10px 14px}
   .mast nav{gap:12px}
+  /* phone: one-line masthead, byline lives in the footer, so the result sits on the first screen */
+  .mast{flex-wrap:nowrap;gap:10px;padding:10px 0 8px;font-size:.6rem;letter-spacing:0}
+  .mast nav{gap:10px;flex-wrap:nowrap;overflow-x:auto;min-width:0;white-space:nowrap;scrollbar-width:none}
+  .mast nav::-webkit-scrollbar{display:none}
+  .tool>.small:first-of-type{font-size:.76rem;line-height:1.4}
+  .tool{padding-top:12px}
+  .dateline{display:none}
+  .eyebrow-top{display:none}
+  h1{font-size:1.65rem;margin:.55em 0 .3em}
+  .lede{font-size:1.02rem;line-height:1.4}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{details.ev>summary::after{display:none}.tool select,.tool input,.quick{display:none}}
