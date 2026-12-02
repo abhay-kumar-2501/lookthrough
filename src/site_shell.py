@@ -16,7 +16,7 @@ SITE_NAME = "Lookthrough"
 # Where the site is served from once the repository is public and GitHub Pages is switched on.
 # Link previews (the card LinkedIn and others draw when the address is pasted) need full addresses,
 # so this is the one place to change if the repository is renamed or a custom domain is used.
-SITE_URL = "https://abhay-kumar-2501.github.io/lookthrough/"
+SITE_URL = "https://abhay-kumar.com/lookthrough/"
 CARD = "assets/card.png"  # 1200 x 627, drawn by make_charts.py
 CARD_SIZE = (1200, 627)
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315181e'/%3E"

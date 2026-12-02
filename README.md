@@ -4,9 +4,9 @@
 
 [![Tests](https://github.com/abhay-kumar-2501/lookthrough/actions/workflows/tests.yml/badge.svg)](https://github.com/abhay-kumar-2501/lookthrough/actions/workflows/tests.yml)
 
-**[Open the site](https://abhay-kumar-2501.github.io/lookthrough/)** · By Abhay Kumar ([LinkedIn](https://www.linkedin.com/in/abhay-kumar2501)) · Figures are from filings read up to 17 November 2026.
+**[Open the site](https://abhay-kumar.com/lookthrough/)** · By Abhay Kumar ([LinkedIn](https://www.linkedin.com/in/abhay-kumar2501)) · Figures are from filings read up to 17 November 2026.
 
-[![Lookthrough](docs/assets/card.png)](https://abhay-kumar-2501.github.io/lookthrough/)
+[![Lookthrough](docs/assets/card.png)](https://abhay-kumar.com/lookthrough/)
 
 ## What it is
 
