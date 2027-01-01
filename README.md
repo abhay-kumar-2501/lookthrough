@@ -4,13 +4,13 @@
 
 [![Tests](https://github.com/abhay-kumar-2501/lookthrough/actions/workflows/tests.yml/badge.svg)](https://github.com/abhay-kumar-2501/lookthrough/actions/workflows/tests.yml)
 
-**[Open the site](https://abhay-kumar.com/lookthrough/)** · By Abhay Kumar ([LinkedIn](https://www.linkedin.com/in/abhay-kumar2501)) · Figures are from filings read up to 17 November 2026.
+**[Open the site](https://abhay-kumar.com/lookthrough/)** · A personal project by Abhay Kumar ([LinkedIn](https://www.linkedin.com/in/abhay-kumar2501)) · Figures are from filings read up to 17 November 2026.
 
 [![Lookthrough](docs/assets/card.png)](https://abhay-kumar.com/lookthrough/)
 
 ## What it is
 
-Two things, kept apart on purpose: a tool, and the research behind it.
+Two things, kept apart: a tool, and the research behind it.
 
 1. **The tool: your fund.** Pick a fund and see the split: the fund's own report plus arithmetic; the only judgment is which companies count. An S&P 500 fund has 16 cents of every dollar in the six companies building AI's data centers and 15 in the companies that sell them the equipment. A 2060 target-date fund has 17 cents in both together, a 2030 one 11.
 2. **The research: their bills.** Microsoft, Alphabet, Amazon, Meta, Oracle and CoreWeave have borrowed $608bn. Count their leases and they have promised $1.7 trillion, nearly two thirds of it rent. Each company gets a bill, measured in years of its own cash profit.

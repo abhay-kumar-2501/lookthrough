@@ -126,8 +126,8 @@ def ledger_totals(argument: dict) -> dict:
 def description(argument: dict) -> str:
     """The sentence shown under the title when the address is pasted somewhere."""
     t = ledger_totals(argument)
-    return (f"Pick the fund in your 401(k) or IRA and see how much of it is in the six companies building AI's data centers, "
-            f"and what those six have promised to pay: ${t['total'] / 1e12:.1f} trillion. Every figure comes from an SEC filing.")
+    return (f"A personal project. Pick a 401(k) or IRA fund and see how much of it is in the six companies building AI's data "
+            f"centers, and what they have promised to pay: ${t['total'] / 1e12:.1f} trillion. Every figure is from an SEC filing.")
 
 
 def rent_share_in_words(t: dict) -> str:
