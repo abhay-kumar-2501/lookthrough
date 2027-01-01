@@ -165,7 +165,8 @@ def social_card(a: dict, funds: list) -> None:
     fig.text(0.06, 0.865, "LOOK THROUGH YOUR FUND", fontsize=13, color=ACCENT, family="monospace")
     fig.text(0.06, 0.80, "How much of your retirement fund\nis riding on AI's data centers?", fontfamily=SERIF, fontsize=40, color=INK, va="top", linespacing=1.12)
     facts = [
-        (f"${sp['nvidia'] + sp['customers'] + sp['other_ai']:.0f} of $100", "in an S&P 500 index fund is\nin the builders and the\ncompanies supplying them"),
+        (f"\\${sp['nvidia'] + sp['customers'] + sp['other_ai']:.0f} of \\$100",  # escaped: two bare $ make matplotlib typeset maths
+         "in an S&P 500 index fund is\nin the builders and the\ncompanies supplying them"),
         (f"${t['total'] / 1e12:.1f}tn", f"promised by the six builders,\n{make_front.rent_share_in_words(t)} of it rent"),
         (" · ".join(f"{r['pro_forma']:.1f}" for r in hot), " and ".join(a["names"][r["ticker"]] for r in hot) + ":\nthe bill, in years of\ncash profit"),
     ]
